@@ -1,0 +1,202 @@
+@import 'tailwindcss';
+
+body {
+  font-family: var(--font-poppins), sans-serif;
+}
+
+@theme {
+  --text-h1: 36px;
+  --text-h2: 32px;
+  --text-h3: 24px;
+  --text-h4: 18px;
+  --text-xxs: 10px;
+  --text-large:20px;
+
+  --breakpoint-xs: 30rem;
+}
+
+.react-calendar {
+  @apply !border-none rounded-xl !w-full  p-4 bg-white; 
+  font-family: inherit;
+}
+.react-calendar__tile {
+  @apply !border-1 !border-[#F5F5F5];
+  display: flex;
+  padding: 6px 0px;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px !important;
+  font-weight: 400 !important;
+  background: none;
+}
+
+
+.react-calendar__navigation button {
+  background: transparent !important;
+  color: inherit !important;         
+  cursor: default;                     
+}
+
+
+
+.react-calendar__month-view__weekdays__weekday {
+  @apply !text-sm  !capitalize !text-[#A098AE] !no-underline !font-normal xl:!pl-4 !pl-2;
+}
+.react-calendar__month-view__weekdays__weekday abbr {
+  text-decoration: none !important;
+}
+.react-calendar__tile--active:enabled:hover{
+  background-color: none !important;
+}
+
+.react-calendar__tile--active{
+  background-color:white !important;
+}
+.react-calendar__tile--now{
+  background-color: white !important;
+}
+.react-calendar__navigation__arrow {
+  @apply !hidden;
+}
+.react-calendar__month-view__days__day abbr {
+  display: none !important;
+}
+.react-calendar__year-view div{
+ display: none
+}
+.react-calendar__decade-view div{
+   display: none
+}
+.react-calendar__century-view div{
+  display: none
+}
+.react-calendar__navigation__label {
+  @apply !flex !w-full !justify-between   !items-center ;
+  color: #303972 !important;
+  font-weight: 400 !important;
+}
+.react-calendar__month-view__days__day {
+  @apply !text-[#303972];
+}
+.react-calendar__year-view__months {
+  @apply !grid sm:!grid-cols-3 !grid-cols-2 !place-items-center;
+}
+.react-calendar__year-view__months__month {
+  @apply !w-full !max-w-full;
+}
+
+.react-calendar__month-view__days__day--weekend {
+  @apply !text-[#FB7D5B];
+}
+
+.react-calendar__navigation__label__labelText {
+  @apply !flex !justify-between  !w-full !items-center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.custom-calendar .react-calendar__month-view__days__day abbr {
+  display: block !important;
+}
+
+.custom-calendar .react-calendar__month-view__days {
+  @apply !grid !grid-cols-7 lg:!gap-x-5 !w-full lg:!gap-y-5  !place-items-center !gap-x-2 !gap-y-2;
+}
+
+.custom-calendar .react-calendar__month-view__days:hover {
+  @apply !bg-transparent;
+}
+.custom-calendar .react-calendar__navigation__label:hover {
+  @apply !bg-transparent;
+}
+
+.custom-calendar .react-calendar__navigation__label__labelText:hover {
+  @apply !bg-transparent;
+}
+.custom-calendar .react-calendar__tile {
+  @apply !w-full !max-w-[110px] lg:!h-[130px] !h-[70px]  !flex-none !items-start justify-start pt-3 !bg-white !border !rounded-xl !border-[#A098AE] !relative;
+}
+.custom-calendar .react-calendar__month-view__weekdays__weekday abbr {
+  @apply !text-[#A098AE] !font-semibold !text-sm ;
+}
+.custom-calendar .react-calendar__month-view__weekdays {
+  @apply !flex-none !grid !grid-cols-7  !place-items-center;
+}
+
+.custom-calendar .react-calendar__tile abbr {
+  @apply lg:!text-h3 md:!text-lg !text-sm !font-bold !text-[#303972] md:!pl-3 !pl-1 !pt-2;
+}
+.custom-calendar .react-calendar__year-view__months {
+  @apply !grid xl:!grid-cols-5 !place-items-center !gap-x-5 !gap-y-5 md:!grid-cols-2 sm:!grid-cols-1;
+}
+.custom-calendar .react-calendar__year-view__months__month {
+  @apply !w-full !h-full !max-w-[250px] !flex items-center !justify-center;
+}
+
+.custom-calendar .react-calendar__year-view__months__month abbr {
+  @apply !p-0;
+}
+.custom-calendar .react-calendar__decade-view__years {
+  @apply !grid xl:!grid-cols-7 !gap-x-5 !gap-y-5 md:!grid-cols-3 sm:!grid-cols-2 !place-items-center;
+}
+
+.custom-calendar .react-calendar__decade-view__years__year {
+  @apply !w-full !h-full !max-w-[250px] !flex !items-center !justify-center !text-[#303972] !font-bold;
+}
+
+.custom-calendar .react-calendar__century-view__decades {
+  @apply !grid xl:!grid-cols-7 !gap-x-5 !gap-y-5 md:!grid-cols-3 sm:!grid-cols-2 !place-items-center;
+}
+.custom-calendar .react-calendar__century-view__decades__decade {
+  @apply !w-full !h-full !max-w-[250px] !flex !items-center !justify-center !text-[#303972] !font-bold;
+}
+
+.custom-calendar .react-calendar__month-view {
+  @apply lg:!pt-5;
+}
+/* .custom-calendar .react-calendar__viewContainer {
+  @apply !h-full;
+} */
+.custom-calendar .event-day abbr {
+  color: white !important;
+}
+
+.custom-calendar .react-calendar__month-view__days {
+  @apply !h-full;
+}
+
+.custom-calendar .react-calendar__navigation__label {
+  @apply !flex !flex-col;
+}
+.custom-calendar .react-calendar__navigation {
+  @apply !h-fit !flex !flex-col;
+}
+.custom-calendar .react-calendar__month-view__weekdays__weekday {
+  @apply !text-sm  !capitalize !text-[#A098AE] !no-underline !font-normal !pl-0 !pb-[24px];
+}
+
+#chartjs-custom-tooltip {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
